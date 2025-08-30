@@ -1,0 +1,227 @@
+2025-08-28 12:05:03,478 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Imagens
+2025-08-28 12:05:03,489 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Documentos
+2025-08-28 12:05:03,497 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Planilhas
+2025-08-28 12:05:03,511 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Apresentações
+2025-08-28 12:05:03,514 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Vídeos
+2025-08-28 12:05:03,522 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Músicas
+2025-08-28 12:05:03,528 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Arquivos_Compactados
+2025-08-28 12:05:03,531 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Executáveis
+2025-08-28 12:05:03,542 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Código
+2025-08-28 12:05:03,544 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Fontes
+2025-08-28 12:05:03,546 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp69ezhd38\Outros
+2025-08-28 12:05:03,557 - INFO - Arquivo movido: apresentacao.pptx -> Apresentações/
+2025-08-28 12:05:03,567 - INFO - Arquivo movido: arquivo.zip -> Arquivos_Compactados/
+2025-08-28 12:05:03,575 - INFO - Arquivo movido: codigo.js -> Código/
+2025-08-28 12:05:03,580 - INFO - Arquivo movido: documento.pdf -> Documentos/
+2025-08-28 12:05:03,591 - INFO - Arquivo movido: fonte.ttf -> Fontes/
+2025-08-28 12:05:03,595 - INFO - Arquivo movido: imagem.jpg -> Imagens/
+2025-08-28 12:05:03,605 - INFO - Arquivo movido: musica.mp3 -> Músicas/
+2025-08-28 12:05:03,609 - INFO - Arquivo movido: planilha.xlsx -> Planilhas/
+2025-08-28 12:05:03,613 - INFO - Arquivo movido: script.py -> Código/
+2025-08-28 12:05:03,621 - INFO - Arquivo movido: video.mp4 -> Vídeos/
+2025-08-28 12:05:03,623 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:05:03,624 - INFO - Total de arquivos processados: 10
+2025-08-28 12:05:03,624 - INFO - Arquivos movidos: 10
+2025-08-28 12:05:03,627 - INFO - Arquivos pulados: 0
+2025-08-28 12:05:03,629 - INFO - Erros: 0
+2025-08-28 12:05:04,529 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpvz3e3evr\Documentos_Importantes
+2025-08-28 12:05:04,538 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpvz3e3evr\Multimidia
+2025-08-28 12:05:04,544 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpvz3e3evr\Desenvolvimento
+2025-08-28 12:05:04,556 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpvz3e3evr\Outros
+2025-08-28 12:05:04,570 - INFO - Arquivo movido: codigo.js -> Desenvolvimento/
+2025-08-28 12:05:04,578 - ERROR - Erro ao processar codigo.js: 'categories'
+2025-08-28 12:05:04,592 - INFO - Arquivo movido: documento.pdf -> Documentos_Importantes/
+2025-08-28 12:05:04,595 - ERROR - Erro ao processar documento.pdf: 'categories'
+2025-08-28 12:05:04,608 - INFO - Arquivo movido: imagem.jpg -> Multimidia/
+2025-08-28 12:05:04,613 - ERROR - Erro ao processar imagem.jpg: 'categories'
+2025-08-28 12:05:04,628 - INFO - Arquivo movido: musica.mp3 -> Multimidia/
+2025-08-28 12:05:04,628 - ERROR - Erro ao processar musica.mp3: 'categories'
+2025-08-28 12:05:04,631 - INFO - Arquivo movido: script.py -> Desenvolvimento/
+2025-08-28 12:05:04,633 - ERROR - Erro ao processar script.py: 'categories'
+2025-08-28 12:05:04,642 - INFO - Arquivo movido: video.mp4 -> Multimidia/
+2025-08-28 12:05:04,642 - ERROR - Erro ao processar video.mp4: 'categories'
+2025-08-28 12:05:04,644 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:05:04,645 - INFO - Total de arquivos processados: 10
+2025-08-28 12:05:04,645 - INFO - Arquivos movidos: 0
+2025-08-28 12:05:04,645 - INFO - Arquivos pulados: 4
+2025-08-28 12:05:04,646 - INFO - Erros: 6
+2025-08-28 12:05:04,727 - INFO - [DRY RUN] Moveria: codigo.py -> Código/
+2025-08-28 12:05:04,729 - INFO - [DRY RUN] Moveria: imagem.png -> Imagens/
+2025-08-28 12:05:04,731 - INFO - [DRY RUN] Moveria: teste.pdf -> Documentos/
+2025-08-28 12:05:04,737 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:05:04,739 - INFO - Total de arquivos processados: 3
+2025-08-28 12:05:04,741 - INFO - Arquivos movidos: 3
+2025-08-28 12:05:04,741 - INFO - Arquivos pulados: 0
+2025-08-28 12:05:04,742 - INFO - Erros: 0
+2025-08-28 12:05:16,755 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Imagens
+2025-08-28 12:05:16,756 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Documentos
+2025-08-28 12:05:16,757 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Planilhas
+2025-08-28 12:05:16,759 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Apresentações
+2025-08-28 12:05:16,766 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Vídeos
+2025-08-28 12:05:16,769 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Músicas
+2025-08-28 12:05:16,769 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Arquivos_Compactados
+2025-08-28 12:05:16,773 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Executáveis
+2025-08-28 12:05:16,775 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Código
+2025-08-28 12:05:16,777 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Fontes
+2025-08-28 12:05:16,778 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpl3ls7yc2\Outros
+2025-08-28 12:05:16,783 - INFO - Arquivo movido: apresentacao.pptx -> Apresentações/
+2025-08-28 12:05:16,787 - INFO - Arquivo movido: arquivo.zip -> Arquivos_Compactados/
+2025-08-28 12:05:16,788 - INFO - Arquivo movido: codigo.js -> Código/
+2025-08-28 12:05:16,795 - INFO - Arquivo movido: documento.pdf -> Documentos/
+2025-08-28 12:05:16,801 - INFO - Arquivo movido: fonte.ttf -> Fontes/
+2025-08-28 12:05:16,804 - INFO - Arquivo movido: imagem.jpg -> Imagens/
+2025-08-28 12:05:16,809 - INFO - Arquivo movido: musica.mp3 -> Músicas/
+2025-08-28 12:05:16,821 - INFO - Arquivo movido: planilha.xlsx -> Planilhas/
+2025-08-28 12:05:16,823 - INFO - Arquivo movido: script.py -> Código/
+2025-08-28 12:05:16,825 - INFO - Arquivo movido: video.mp4 -> Vídeos/
+2025-08-28 12:05:16,825 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:05:16,826 - INFO - Total de arquivos processados: 10
+2025-08-28 12:05:16,826 - INFO - Arquivos movidos: 10
+2025-08-28 12:05:16,826 - INFO - Arquivos pulados: 0
+2025-08-28 12:05:16,826 - INFO - Erros: 0
+2025-08-28 12:05:16,892 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmporva10j1\Documentos_Importantes
+2025-08-28 12:05:16,893 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmporva10j1\Multimidia
+2025-08-28 12:05:16,894 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmporva10j1\Desenvolvimento
+2025-08-28 12:05:16,895 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmporva10j1\Outros
+2025-08-28 12:05:16,898 - INFO - Arquivo movido: codigo.js -> Desenvolvimento/
+2025-08-28 12:05:16,905 - INFO - Arquivo movido: documento.pdf -> Documentos_Importantes/
+2025-08-28 12:05:16,907 - INFO - Arquivo movido: imagem.jpg -> Multimidia/
+2025-08-28 12:05:16,909 - INFO - Arquivo movido: musica.mp3 -> Multimidia/
+2025-08-28 12:05:16,911 - INFO - Arquivo movido: script.py -> Desenvolvimento/
+2025-08-28 12:05:16,913 - INFO - Arquivo movido: video.mp4 -> Multimidia/
+2025-08-28 12:05:16,914 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:05:16,914 - INFO - Total de arquivos processados: 10
+2025-08-28 12:05:16,914 - INFO - Arquivos movidos: 6
+2025-08-28 12:05:16,914 - INFO - Arquivos pulados: 4
+2025-08-28 12:05:16,915 - INFO - Erros: 0
+2025-08-28 12:05:16,944 - INFO - [DRY RUN] Moveria: codigo.py -> Código/
+2025-08-28 12:05:16,945 - INFO - [DRY RUN] Moveria: imagem.png -> Imagens/
+2025-08-28 12:05:16,945 - INFO - [DRY RUN] Moveria: teste.pdf -> Documentos/
+2025-08-28 12:05:16,946 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:05:16,946 - INFO - Total de arquivos processados: 3
+2025-08-28 12:05:16,947 - INFO - Arquivos movidos: 3
+2025-08-28 12:05:16,947 - INFO - Arquivos pulados: 0
+2025-08-28 12:05:16,947 - INFO - Erros: 0
+2025-08-28 12:07:22,141 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Imagens
+2025-08-28 12:07:22,142 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Documentos
+2025-08-28 12:07:22,143 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Planilhas
+2025-08-28 12:07:22,145 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Apresentações
+2025-08-28 12:07:22,146 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Vídeos
+2025-08-28 12:07:22,151 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Músicas
+2025-08-28 12:07:22,154 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Arquivos_Compactados
+2025-08-28 12:07:22,157 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Executáveis
+2025-08-28 12:07:22,159 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Código
+2025-08-28 12:07:22,160 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Fontes
+2025-08-28 12:07:22,162 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmp5g8b_4mk\Outros
+2025-08-28 12:07:22,164 - INFO - Arquivo movido: apresentacao.pptx -> Apresentações/
+2025-08-28 12:07:22,172 - INFO - Arquivo movido: arquivo.zip -> Arquivos_Compactados/
+2025-08-28 12:07:22,175 - INFO - Arquivo movido: codigo.js -> Código/
+2025-08-28 12:07:22,178 - INFO - Arquivo movido: documento.pdf -> Documentos/
+2025-08-28 12:07:22,180 - INFO - Arquivo movido: fonte.ttf -> Fontes/
+2025-08-28 12:07:22,188 - INFO - Arquivo movido: imagem.jpg -> Imagens/
+2025-08-28 12:07:22,190 - INFO - Arquivo movido: musica.mp3 -> Músicas/
+2025-08-28 12:07:22,196 - INFO - Arquivo movido: planilha.xlsx -> Planilhas/
+2025-08-28 12:07:22,203 - INFO - Arquivo movido: script.py -> Código/
+2025-08-28 12:07:22,204 - INFO - Arquivo movido: video.mp4 -> Vídeos/
+2025-08-28 12:07:22,206 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:07:22,206 - INFO - Total de arquivos processados: 10
+2025-08-28 12:07:22,207 - INFO - Arquivos movidos: 10
+2025-08-28 12:07:22,208 - INFO - Arquivos pulados: 0
+2025-08-28 12:07:22,208 - INFO - Erros: 0
+2025-08-28 12:07:22,276 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpqdd5dghm\Documentos_Importantes
+2025-08-28 12:07:22,278 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpqdd5dghm\Multimidia
+2025-08-28 12:07:22,279 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpqdd5dghm\Desenvolvimento
+2025-08-28 12:07:22,285 - INFO - Diretório criado: C:\Users\MATHEU~1\AppData\Local\Temp\tmpqdd5dghm\Outros
+2025-08-28 12:07:22,288 - INFO - Arquivo movido: codigo.js -> Desenvolvimento/
+2025-08-28 12:07:22,291 - INFO - Arquivo movido: documento.pdf -> Documentos_Importantes/
+2025-08-28 12:07:22,294 - INFO - Arquivo movido: imagem.jpg -> Multimidia/
+2025-08-28 12:07:22,296 - INFO - Arquivo movido: musica.mp3 -> Multimidia/
+2025-08-28 12:07:22,300 - INFO - Arquivo movido: script.py -> Desenvolvimento/
+2025-08-28 12:07:22,303 - INFO - Arquivo movido: video.mp4 -> Multimidia/
+2025-08-28 12:07:22,303 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:07:22,304 - INFO - Total de arquivos processados: 10
+2025-08-28 12:07:22,304 - INFO - Arquivos movidos: 6
+2025-08-28 12:07:22,304 - INFO - Arquivos pulados: 4
+2025-08-28 12:07:22,304 - INFO - Erros: 0
+2025-08-28 12:07:22,340 - INFO - [DRY RUN] Moveria: codigo.py -> Código/
+2025-08-28 12:07:22,341 - INFO - [DRY RUN] Moveria: imagem.png -> Imagens/
+2025-08-28 12:07:22,342 - INFO - [DRY RUN] Moveria: teste.pdf -> Documentos/
+2025-08-28 12:07:22,342 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:07:22,343 - INFO - Total de arquivos processados: 3
+2025-08-28 12:07:22,343 - INFO - Arquivos movidos: 3
+2025-08-28 12:07:22,343 - INFO - Arquivos pulados: 0
+2025-08-28 12:07:22,344 - INFO - Erros: 0
+2025-08-28 12:07:26,115 - INFO - [DRY RUN] Moveria: config.json -> Código/
+2025-08-28 12:07:26,116 - INFO - [DRY RUN] Moveria: exemplo_uso.py -> Código/
+2025-08-28 12:07:26,117 - INFO - [DRY RUN] Moveria: file_organizer.py -> Código/
+2025-08-28 12:07:26,117 - INFO - [DRY RUN] Moveria: INSTRUCOES_RAPIDAS.md -> Documentos/
+2025-08-28 12:07:26,117 - INFO - [DRY RUN] Moveria: monitor_exemplo.py -> Código/
+2025-08-28 12:07:26,118 - INFO - [DRY RUN] Moveria: README.md -> Documentos/
+2025-08-28 12:07:26,118 - INFO - [DRY RUN] Moveria: requirements.txt -> Documentos/
+2025-08-28 12:07:26,119 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:07:26,119 - INFO - Total de arquivos processados: 9
+2025-08-28 12:07:26,119 - INFO - Arquivos movidos: 7
+2025-08-28 12:07:26,119 - INFO - Arquivos pulados: 2
+2025-08-28 12:07:26,119 - INFO - Erros: 0
+2025-08-28 12:10:28,888 - INFO - [DRY RUN] Moveria: codigo.py -> Código/
+2025-08-28 12:10:28,888 - INFO - [DRY RUN] Moveria: documento.pdf -> Documentos/
+2025-08-28 12:10:28,889 - INFO - [DRY RUN] Moveria: imagem.jpg -> Imagens/
+2025-08-28 12:10:28,890 - INFO - [DRY RUN] Moveria: musica.mp3 -> Músicas/
+2025-08-28 12:10:28,890 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:10:28,890 - INFO - Total de arquivos processados: 4
+2025-08-28 12:10:28,890 - INFO - Arquivos movidos: 4
+2025-08-28 12:10:28,891 - INFO - Arquivos pulados: 0
+2025-08-28 12:10:28,892 - INFO - Erros: 0
+2025-08-28 12:11:25,068 - INFO - Diretório criado: teste_organizacao\Imagens
+2025-08-28 12:11:25,069 - INFO - Diretório criado: teste_organizacao\Documentos
+2025-08-28 12:11:25,070 - INFO - Diretório criado: teste_organizacao\Planilhas
+2025-08-28 12:11:25,071 - INFO - Diretório criado: teste_organizacao\Apresentações
+2025-08-28 12:11:25,071 - INFO - Diretório criado: teste_organizacao\Vídeos
+2025-08-28 12:11:25,073 - INFO - Diretório criado: teste_organizacao\Músicas
+2025-08-28 12:11:25,074 - INFO - Diretório criado: teste_organizacao\Arquivos_Compactados
+2025-08-28 12:11:25,075 - INFO - Diretório criado: teste_organizacao\Executáveis
+2025-08-28 12:11:25,076 - INFO - Diretório criado: teste_organizacao\Código
+2025-08-28 12:11:25,076 - INFO - Diretório criado: teste_organizacao\Fontes
+2025-08-28 12:11:25,079 - INFO - Diretório criado: teste_organizacao\Outros
+2025-08-28 12:11:25,086 - INFO - Arquivo movido: codigo.py -> Código/
+2025-08-28 12:11:25,088 - INFO - Arquivo movido: documento.pdf -> Documentos/
+2025-08-28 12:11:25,089 - INFO - Arquivo movido: imagem.jpg -> Imagens/
+2025-08-28 12:11:25,091 - INFO - Arquivo movido: musica.mp3 -> Músicas/
+2025-08-28 12:11:25,091 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:11:25,095 - INFO - Total de arquivos processados: 4
+2025-08-28 12:11:25,095 - INFO - Arquivos movidos: 4
+2025-08-28 12:11:25,095 - INFO - Arquivos pulados: 0
+2025-08-28 12:11:25,095 - INFO - Erros: 0
+2025-08-28 12:14:28,169 - INFO - [DRY RUN] Moveria: arquivo.zip -> Arquivos_Compactados/
+2025-08-28 12:14:28,169 - INFO - [DRY RUN] Moveria: codigo.py -> Código/
+2025-08-28 12:14:28,170 - INFO - [DRY RUN] Moveria: documento.pdf -> Documentos/
+2025-08-28 12:14:28,170 - INFO - [DRY RUN] Moveria: imagem.jpg -> Imagens/
+2025-08-28 12:14:28,170 - INFO - [DRY RUN] Moveria: musica.mp3 -> Músicas/
+2025-08-28 12:14:28,170 - INFO - [DRY RUN] Moveria: video.mp4 -> Vídeos/
+2025-08-28 12:14:28,171 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:14:28,171 - INFO - Total de arquivos processados: 6
+2025-08-28 12:14:28,171 - INFO - Arquivos movidos: 6
+2025-08-28 12:14:28,171 - INFO - Arquivos pulados: 0
+2025-08-28 12:14:28,171 - INFO - Erros: 0
+2025-08-28 12:14:32,505 - INFO - Diretório criado: teste_organizacao\Imagens
+2025-08-28 12:14:32,516 - INFO - Diretório criado: teste_organizacao\Documentos
+2025-08-28 12:14:32,517 - INFO - Diretório criado: teste_organizacao\Planilhas
+2025-08-28 12:14:32,519 - INFO - Diretório criado: teste_organizacao\Apresentações
+2025-08-28 12:14:32,523 - INFO - Diretório criado: teste_organizacao\Vídeos
+2025-08-28 12:14:32,525 - INFO - Diretório criado: teste_organizacao\Músicas
+2025-08-28 12:14:32,528 - INFO - Diretório criado: teste_organizacao\Arquivos_Compactados
+2025-08-28 12:14:32,530 - INFO - Diretório criado: teste_organizacao\Executáveis
+2025-08-28 12:14:32,533 - INFO - Diretório criado: teste_organizacao\Código
+2025-08-28 12:14:32,539 - INFO - Diretório criado: teste_organizacao\Fontes
+2025-08-28 12:14:32,548 - INFO - Diretório criado: teste_organizacao\Outros
+2025-08-28 12:14:32,551 - INFO - Arquivo movido: arquivo.zip -> Arquivos_Compactados/
+2025-08-28 12:14:32,565 - INFO - Arquivo movido: codigo.py -> Código/
+2025-08-28 12:14:32,629 - INFO - Arquivo movido: documento.pdf -> Documentos/
+2025-08-28 12:14:32,659 - INFO - Arquivo movido: imagem.jpg -> Imagens/
+2025-08-28 12:14:32,674 - INFO - Arquivo movido: musica.mp3 -> Músicas/
+2025-08-28 12:14:32,685 - INFO - Arquivo movido: video.mp4 -> Vídeos/
+2025-08-28 12:14:32,700 - INFO - === ESTATÍSTICAS DA ORGANIZAÇÃO ===
+2025-08-28 12:14:32,702 - INFO - Total de arquivos processados: 6
+2025-08-28 12:14:32,704 - INFO - Arquivos movidos: 6
+2025-08-28 12:14:32,724 - INFO - Arquivos pulados: 0
+2025-08-28 12:14:32,737 - INFO - Erros: 0

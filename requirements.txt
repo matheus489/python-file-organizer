@@ -1,0 +1,19 @@
+# Script de Organização de Arquivos - Requisitos
+# Este projeto usa apenas bibliotecas padrão do Python 3.6+
+
+# Python 3.6 ou superior é necessário
+# Bibliotecas utilizadas (todas incluídas no Python padrão):
+# - os
+# - json
+# - shutil
+# - logging
+# - datetime
+# - pathlib
+# - typing
+# - time
+# - argparse
+# - tempfile (usado apenas no exemplo)
+
+# Não há dependências externas para instalar!
+# O script está pronto para uso após ter Python 3.6+ instalado.
+
